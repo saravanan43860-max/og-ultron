@@ -1,0 +1,14 @@
+{
+  "name": "ultron-01",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=ultron-01-frontend",
+    "build": "npm run build --workspace=ultron-01-frontend",
+    "start": "npm run start --workspace=ultron-01-frontend",
+    "lint": "npm run typecheck --workspace=ultron-01-frontend"
+  }
+}
